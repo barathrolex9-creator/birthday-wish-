@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 💖</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* Floating hearts */
+.heart{
+    position:absolute;
+    bottom:-20px;
+    font-size:20px;
+    animation: floatUp 6s linear infinite;
+    opacity:0.7;
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0) scale(1);
+        opacity:0;
+    }
+    20%{opacity:1;}
+    100%{
+        transform:translateY(-120vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+/* Card */
+.card{
+    background:white;
+    padding:35px 45px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+    animation: cardEnter 1.2s ease;
+    z-index:10;
+}
+
+@keyframes cardEnter{
+    0%{
+        transform:scale(0.3) rotate(-10deg);
+        opacity:0;
+    }
+    100%{
+        transform:scale(1) rotate(0);
+        opacity:1;
+    }
+}
+
+h1{
+    color:#ff4d6d;
+    font-size:38px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 5px #ff4d6d;}
+    to{text-shadow:0 0 20px #ff4d6d;}
+}
+
+h2{
+    margin-top:10px;
+    color:#333;
+}
+
+.cake{
+    font-size:65px;
+    margin:20px 0;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+.message{
+    font-size:17px;
+    color:#555;
+    line-height:1.7;
+    margin-top:10px;
+    animation: fadeIn 2.5s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+.from{
+    margin-top:20px;
+    font-size:14px;
+    color:#999;
+    animation: slideUp 2s ease;
+}
+
+@keyframes slideUp{
+    from{
+        transform:translateY(20px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- hearts -->
+<span class="heart" style="left:10%; animation-delay:0s;">💖</span>
+<span class="heart" style="left:25%; animation-delay:2s;">💗</span>
+<span class="heart" style="left:40%; animation-delay:1s;">💘</span>
+<span class="heart" style="left:55%; animation-delay:3s;">💓</span>
+<span class="heart" style="left:70%; animation-delay:0.5s;">💞</span>
+<span class="heart" style="left:85%; animation-delay:2.5s;">💖</span>
+
+<div class="card">
+    <h1>Happy Birthday kannadii💖</h1>
+    <h2>To Someone Special ✨</h2>
+
+    <div class="cake">🎂</div>
+
+    <div class="message">
+        Today is special because <br>
+        **YOU** are special 💫 <br>
+        Your smile can literally make my day better 😌  
+        Hope this year brings you  
+        endless happiness & love 💕
+    </div>
+
+    <div class="from">
+        — From someone who secretly smiles because of you 🌸
+    </div>
+</div>
+
+</body>
+</html>
